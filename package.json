@@ -1,0 +1,33 @@
+{
+  "name": "string-ai-unblocker-mcp",
+  "version": "1.0.0",
+  "description": "Official String AI Unblocker MCP Server – fetch and search the web via the String AI API from any MCP client",
+  "type": "module",
+  "bin": {
+    "string-ai-unblocker-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "keywords": [
+    "mcp",
+    "string-ai",
+    "web-scraping",
+    "web-unblocker",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
