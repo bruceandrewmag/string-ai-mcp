@@ -8,8 +8,8 @@ VS Code, Cursor, Windsurf, Claude Desktop, and more — to String AI's powerful 
 
 | Tool                   | Description                                                                                      |
 | ---------------------- | ------------------------------------------------------------------------------------------------ |
-| `web_unblocker_fetch`  | Fetch any webpage with automatic anti-bot bypass, CAPTCHA handling, and JavaScript rendering     |
-| `web_unblocker_search` | Search the web with reliable results — bypasses rate limits and bot protection on search engines |
+| `unblocker_fetch`  | Fetch any webpage with automatic anti-bot bypass, CAPTCHA handling, and JavaScript rendering     |
+| `unblocker_search` | Search the web with reliable results — bypasses rate limits and bot protection on search engines |
 
 ## Quick Start
 
@@ -147,8 +147,8 @@ tool from the UI.
 ```
 
 1. The IDE spawns this server as a child process and communicates over **stdio**.
-2. When the LLM decides it needs web content, it invokes `web_unblocker_fetch`
-   or `web_unblocker_search`.
+2. When the LLM decides it needs web content, it invokes `unblocker_fetch`
+   or `unblocker_search`.
 3. This server forwards the request to String AI's Unblocker API (using your API key from
    the environment) and returns the result to the LLM.
 
