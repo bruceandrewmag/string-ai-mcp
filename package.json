@@ -1,15 +1,19 @@
 {
-  "name": "string-ai-unblocker-mcp",
+  "name": "string-ai-mcp",
   "version": "1.0.0",
   "description": "Official String AI Unblocker MCP Server – fetch and search the web via the String AI API from any MCP client",
   "type": "module",
   "bin": {
-    "string-ai-unblocker-mcp": "./build/index.js"
+    "string-ai-mcp": "./build/index.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
-    "start": "node build/index.js"
+    "start": "node build/index.js",
+    "prepublishOnly": "npm run build"
   },
   "files": [
     "build"
@@ -22,6 +26,14 @@
     "model-context-protocol"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/durable-alpha/string-ai-mcp.git"
+  },
+  "homepage": "https://github.com/durable-alpha/string-ai-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/durable-alpha/string-ai-mcp/issues"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.1",
     "zod": "^3.25.0"

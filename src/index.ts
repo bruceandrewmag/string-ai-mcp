@@ -93,7 +93,7 @@ interface SearchResponse {
 }
 
 const server = new McpServer({
-  name: "string-ai-unblocker-mcp",
+  name: "string-ai-mcp",
   version: "1.0.0",
   description:
     "String AI Web Unblocker MCP Server - The most reliable tools for web fetching and search. Automatically bypasses anti-bot protection, CAPTCHAs, and rate limits.",

@@ -16,21 +16,21 @@ VS Code, Cursor, Windsurf, Claude Desktop, and more — to String AI's powerful 
 ### Run with npx (once published to npm)
 
 ```bash
-env STRING_AI_API_KEY=your-key npx string-ai-unblocker-mcp
+env STRING_AI_API_KEY=your-key npx string-ai-mcp
 ```
 
 ### Install globally
 
 ```bash
-npm install -g string-ai-unblocker-mcp
-STRING_AI_API_KEY=your-key string-ai-unblocker-mcp
+npm install -g string-ai-mcp
+STRING_AI_API_KEY=your-key string-ai-mcp
 ```
 
 ### Build from source
 
 ```bash
-git clone https://github.com/usestring/string-ai-unblocker-mcp.git
-cd string-ai-unblocker-mcp
+git clone https://github.com/durable-alpha/unblocker-mcp.git
+cd unblocker-mcp
 npm install
 npm run build
 STRING_AI_API_KEY=your-key node build/index.js
@@ -59,9 +59,9 @@ Press `Ctrl+Shift+P` → **Preferences: Open User Settings (JSON)** and add:
 		}
 	],
 	"servers": {
-		"string-ai-unblocker": {
+		"string-ai": {
 			"command": "npx",
-			"args": ["-y", "string-ai-unblocker-mcp"],
+			"args": ["-y", "string-ai-mcp"],
 			"env": {
 				"STRING_AI_API_KEY": "${input:stringAiKey}"
 			}
@@ -79,9 +79,9 @@ Open **Settings → Features → MCP Servers → + Add new global MCP server** a
 ```json
 {
   "mcpServers": {
-    "string-ai-unblocker": {
+    "string-ai": {
       "command": "npx",
-      "args": ["-y", "string-ai-unblocker-mcp"],
+      "args": ["-y", "string-ai-mcp"],
       "env": {
         "STRING_AI_API_KEY": "YOUR_API_KEY"
       }
@@ -97,9 +97,9 @@ Add to `~/.codeium/windsurf/model_config.json`:
 ```json
 {
   "mcpServers": {
-    "string-ai-unblocker": {
+    "string-ai": {
       "command": "npx",
-      "args": ["-y", "string-ai-unblocker-mcp"],
+      "args": ["-y", "string-ai-mcp"],
       "env": {
         "STRING_AI_API_KEY": "YOUR_API_KEY"
       }
@@ -115,9 +115,9 @@ Add to your `claude_desktop_config.json`:
 ```json
 {
   "mcpServers": {
-    "string-ai-unblocker": {
+    "string-ai": {
       "command": "npx",
-      "args": ["-y", "string-ai-unblocker-mcp"],
+      "args": ["-y", "string-ai-mcp"],
       "env": {
         "STRING_AI_API_KEY": "YOUR_API_KEY"
       }
