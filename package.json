@@ -1,6 +1,9 @@
 {
-  "name": "string-ai-mcp",
+  "name": "@usestring/mcp",
   "version": "1.0.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Official String AI Unblocker MCP Server – fetch and search the web via the String AI API from any MCP client",
   "type": "module",
   "bin": {

@@ -16,21 +16,21 @@ VS Code, Cursor, Windsurf, Claude Desktop, and more — to String AI's powerful 
 ### Run with npx (once published to npm)
 
 ```bash
-env STRING_AI_API_KEY=your-key npx string-ai-mcp
+env STRING_AI_API_KEY=your-key npx @usestring/mcp
 ```
 
 ### Install globally
 
 ```bash
-npm install -g string-ai-mcp
+npm install -g @usestring/mcp
 STRING_AI_API_KEY=your-key string-ai-mcp
 ```
 
 ### Build from source
 
 ```bash
-git clone https://github.com/durable-alpha/unblocker-mcp.git
-cd unblocker-mcp
+git clone https://github.com/durable-alpha/string-ai-mcp.git
+cd string-ai-mcp
 npm install
 npm run build
 STRING_AI_API_KEY=your-key node build/index.js
@@ -61,7 +61,7 @@ Press `Ctrl+Shift+P` → **Preferences: Open User Settings (JSON)** and add:
 	"servers": {
 		"string-ai": {
 			"command": "npx",
-			"args": ["-y", "string-ai-mcp"],
+			"args": ["-y", "@usestring/mcp"],
 			"env": {
 				"STRING_AI_API_KEY": "${input:stringAiKey}"
 			}
@@ -81,7 +81,7 @@ Open **Settings → Features → MCP Servers → + Add new global MCP server** a
   "mcpServers": {
     "string-ai": {
       "command": "npx",
-      "args": ["-y", "string-ai-mcp"],
+      "args": ["-y", "@usestring/mcp"],
       "env": {
         "STRING_AI_API_KEY": "YOUR_API_KEY"
       }
@@ -99,7 +99,7 @@ Add to `~/.codeium/windsurf/model_config.json`:
   "mcpServers": {
     "string-ai": {
       "command": "npx",
-      "args": ["-y", "string-ai-mcp"],
+      "args": ["-y", "@usestring/mcp"],
       "env": {
         "STRING_AI_API_KEY": "YOUR_API_KEY"
       }
@@ -117,7 +117,7 @@ Add to your `claude_desktop_config.json`:
   "mcpServers": {
     "string-ai": {
       "command": "npx",
-      "args": ["-y", "string-ai-mcp"],
+      "args": ["-y", "@usestring/mcp"],
       "env": {
         "STRING_AI_API_KEY": "YOUR_API_KEY"
       }
