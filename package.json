@@ -7,7 +7,7 @@
   "description": "Official String AI Web Access MCP Server – fetch and search the web via the String AI API from any MCP client",
   "type": "module",
   "bin": {
-    "string-ai-mcp": "./build/index.js"
+    "string-ai-mcp": "build/index.js"
   },
   "engines": {
     "node": ">=18"
