@@ -1,15 +1,15 @@
-# String AI Unblocker MCP Server
+# String AI Web Access MCP Server
 
 The official [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server for
-[String AI](https://usestring.ai)'s Web Unblocker API. Connect any MCP-compatible client —
+[String AI](https://usestring.ai)'s Web Access API. Connect any MCP-compatible client —
 VS Code, Cursor, Windsurf, Claude Desktop, and more — to String AI's powerful web access capabilities.
 
 ## Tools
 
 | Tool                   | Description                                                                                      |
 | ---------------------- | ------------------------------------------------------------------------------------------------ |
-| `unblocker_fetch`  | Fetch any webpage with automatic anti-bot bypass, CAPTCHA handling, and JavaScript rendering     |
-| `unblocker_search` | Search the web with reliable results — bypasses rate limits and bot protection on search engines |
+| `web_access_fetch`  | Fetch any webpage with automatic anti-bot bypass, CAPTCHA handling, and JavaScript rendering     |
+| `web_access_search` | Search the web with reliable results — bypasses rate limits and bot protection on search engines |
 
 ## Quick Start
 
@@ -142,19 +142,19 @@ tool from the UI.
 ```
 ┌──────────────────┐   stdio (JSON-RPC)   ┌──────────────────┐   HTTPS   ┌──────────────────┐
 │  VS Code / Cursor │ ◄──────────────────► │  String AI       │ ────────► │  String AI       │
-│  Windsurf / Claude│                      │  Unblocker MCP   │           │  Unblocker API   │
+│  Windsurf / Claude│                      │  Web Access MCP  │           │  Web Access API  │
 └──────────────────┘                       └──────────────────┘           └──────────────────┘
 ```
 
 1. The IDE spawns this server as a child process and communicates over **stdio**.
-2. When the LLM decides it needs web content, it invokes `unblocker_fetch`
-   or `unblocker_search`.
-3. This server forwards the request to String AI's Unblocker API (using your API key from
+2. When the LLM decides it needs web content, it invokes `web_access_fetch`
+   or `web_access_search`.
+3. This server forwards the request to String AI's Web Access API (using your API key from
    the environment) and returns the result to the LLM.
 
 ## About String AI
 
-[String AI](https://usestring.ai) provides a powerful web unblocker API that handles proxies,
+[String AI](https://usestring.ai) provides a powerful web access API that handles proxies,
 anti-bot measures, and JavaScript rendering automatically. Get your API key at
 [usestring.ai](https://usestring.ai).
 

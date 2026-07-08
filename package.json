@@ -4,7 +4,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "description": "Official String AI Unblocker MCP Server – fetch and search the web via the String AI API from any MCP client",
+  "description": "Official String AI Web Access MCP Server – fetch and search the web via the String AI API from any MCP client",
   "type": "module",
   "bin": {
     "string-ai-mcp": "./build/index.js"
@@ -25,7 +25,7 @@
     "mcp",
     "string-ai",
     "web-scraping",
-    "web-unblocker",
+    "web-access",
     "model-context-protocol"
   ],
   "license": "MIT",

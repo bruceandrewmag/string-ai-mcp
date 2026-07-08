@@ -8,9 +8,9 @@
 		}
 	],
 	"servers": {
-		"string-ai-unblocker": {
+		"string-ai-web-access": {
 			"command": "npx",
-			"args": ["-y", "string-ai-unblocker-mcp"],
+			"args": ["-y", "@usestring/mcp"],
 			"env": {
 				"STRING_AI_API_KEY": "${input:stringAiKey}"
 			}
