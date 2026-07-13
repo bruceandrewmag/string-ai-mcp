@@ -10,6 +10,21 @@ VS Code, Cursor, Windsurf, Claude Desktop, and more — to String AI's powerful 
 | ---------------------- | ------------------------------------------------------------------------------------------------ |
 | `web_access_fetch`  | Fetch any webpage with automatic anti-bot bypass, CAPTCHA handling, and JavaScript rendering     |
 | `web_access_search` | Search the web with reliable results — bypasses rate limits and bot protection on search engines |
+| `web_access_sitemap` | Crawl a whole site and map its URLs as an asynchronous job — one tool drives the lifecycle via `action` |
+
+### `web_access_sitemap` — sitemap crawl jobs
+
+A crawl is a two-phase, asynchronous **quote → approve → poll → read** job:
+nothing is crawled or billed until the quote is explicitly approved.
+
+| `action`  | What it does                                                                                       |
+| --------- | -------------------------------------------------------------------------------------------------- |
+| `submit`  | Quote a crawl (`url` required; `maxPages` ≤ 10000 default 10, `maxDepth` ≤ 100 default 2, `pathPrefix`, `budgetUsd`, `useSitemap` optional). Returns `jobId` + `estimatedCostUsd` + `estimatedPages`, status `awaiting_approval`. |
+| `approve` | Billing consent — starts the crawl. 402 = insufficient funds; 409 `partial_state` = retry approve.  |
+| `status`  | Poll progress: `awaiting_approval` → `running` (`pending`/`processed`) → `completed` \| `failed` \| `canceled` \| `token_cap_exceeded`; `partial_state` = retry approve. Returns counts only — URLs come from `results`. |
+| `results` | Paginated discovered URLs (`limit` ≤ 5000 default 1000, `offset`). Durable after completion; per-URL `discoveredUrls` is only present for ~1h. |
+| `cancel`  | Stop a non-terminal job; already-fetched pages stay billed and readable.                            |
+| `list`    | The account's recent crawl jobs (`limit` ≤ 100 default 20, `offset`).                               |
 
 ## Quick Start
 
