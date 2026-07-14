@@ -1,6 +1,7 @@
 {
   "name": "@usestring/mcp",
-  "version": "1.2.0",
+  "version": "1.2.1",
+  "mcpName": "ai.usestring/web-access",
   "publishConfig": {
     "access": "public"
   },
